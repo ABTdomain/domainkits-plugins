@@ -18,6 +18,7 @@ Before a multi-tool sequence the user did not ask for, confirm the goal with the
 | Stage | Tools | What they find |
 |---|---|---|
 | Newly registered | `nrds` | Recent registrations by keyword or TLD, with filters |
+| New websites | `new_website_list` | Sites that recently went live on newly registered domains, by description or by filters (platform, payment, category, language, go-live time) |
 | Registered | `active`, `aged`, `market` | Live registered domains. `aged` for long registration histories, `market` for names with marketplace listing data |
 | Expired | `expired` | Domains in the deletion cycle, not yet open for registration |
 | Deleted | `deleted` | Domains deleted after expiring, as of the latest data update |
